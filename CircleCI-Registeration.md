@@ -36,10 +36,19 @@ Pipeline 命名随意，示例为 `dailycheckin`:
 
 ![](https://cdn.jsdelivr.net/gh/timerring/scratchpad2023/2024/2025-05-30-12-43-25.png)
 
-默认即可：
+这里选择添加新的 trigger。
 
-![](https://cdn.jsdelivr.net/gh/timerring/scratchpad2023/2024/2025-05-30-12-44-28.png)
+![](https://cdn.jsdelivr.net/gh/timerring/scratchpad2023/2024/2025-06-01-17-23-39.png)
+
+**接着 trigger 的名称自定义即可，branch 分支填写 main。然后你就会获得生成的 Webhook 的url，将 secret 替换 <SECRET> 部分形成完整的 url，作为变量 `CIRCLECI_WEBHOOK_URL` 填写在 Github Actions 的 secrets 中**。
+
+![](https://cdn.jsdelivr.net/gh/timerring/scratchpad2023/2024/2025-06-01-17-17-16.png)
+
 
 到此结束所有配置：
 
-![](https://cdn.jsdelivr.net/gh/timerring/scratchpad2023/2024/2025-05-30-13-07-52.png)
+![](https://cdn.jsdelivr.net/gh/timerring/scratchpad2023/2024/2025-06-01-17-27-40.png)
+
+（如果觉得多余，可以创建完成以后，在 setting 中删除多余的 trigger，仅保留 webhook 的方式）
+
+![](https://cdn.jsdelivr.net/gh/timerring/scratchpad2023/2024/2025-06-01-17-28-14.png)
